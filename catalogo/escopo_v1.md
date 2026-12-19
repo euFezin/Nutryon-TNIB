@@ -1,35 +1,39 @@
-# Nutryon v1 — Catálogo confirmado
+# TNIB — escopo e estado da versão 1
 
-Atualizado em 2026-12-16. A primeira versão contém **100 produtos verificados**, organizados no CSV para consulta e preservados em JSON como dataset mestre. O censo dos portfólios permanece aberto; esta versão não pretende representar todos os produtos existentes no mercado.
+Atualizado em 2026-12-18. A exportação publicada da versão 0.2.0 contém **218 produtos verificados**. O mestre contém **219 registros: 218 verificados e 1 inconsistente**. `pendencias.json` preserva 33 itens identificados que não entram nas exportações.
+
+O censo de fabricantes e linhas continua aberto; estes totais descrevem a cobertura já incluída, não a totalidade do mercado.
 
 ## Cobertura publicada
 
-| Fabricante | Marcas | Verificados | Observação |
+| Fabricante | Marca(s) | Verificados | Estado do censo |
 |---|---|---:|---|
-| Laticínios Bela Vista S.A. | Piracanjuba / ProForce | 15 | Wheys e bebidas proteicas do escopo priorizado. |
-| BRG Suplementos Nutricionais Ltda. | Integralmédica | 6 | Sabores identificados da linha Whey 100% Pure. |
-| Pandurata Alimentos Ltda. | Bauducco | 51 | Biscoitos, torradas, Cereale, bolinhos e snacks. Há 1 registro inconsistente preservado no mestre, fora da tabela publicada. |
-| BOLD Snacks | BOLD | 28 | Whey 3W, barras, wafer proteico e tubos proteicos. |
-| **Total publicado** | **4 fabricantes** | **100** | Apenas registros com informações nutricionais confirmadas em fonte oficial textual. |
+| Laticínios Bela Vista S.A. | Piracanjuba / ProForce | 15 | Aberto; recorte prioriza Whey e bebidas proteicas. |
+| BRG Suplementos Nutricionais Ltda. | Integralmédica / Darkness | 48 | Aberto. |
+| Pandurata Alimentos Ltda. | Bauducco | 51 | Aberto; 1 registro inconsistente fora da publicação. |
+| BOLD Snacks | BOLD | 28 | Aberto. |
+| Growth Supplements | Growth Supplements | 4 | Aberto. |
+| Danone Ltda. | YoPRO | 4 | Aberto. |
+| American Product LTDA | Dark Lab | 43 | Aberto. |
+| DUX COMPANY S.A. | Dux Human Health | 25 | Aberto. |
+| **Total publicado** | **8 fabricantes** | **218** | Apenas registros `verificado`. |
 
 ## Pendências e inconsistências
 
-- `pendencias.json` mantém 33 itens Piracanjuba sem tabela nutricional verificável; não estão incluídos no CSV publicado.
-- O mestre mantém a Chocolomba Gotas 100 g com status **inconsistente**. A própria tabela oficial informa nutrientes que, somados, ultrapassam o peso da porção declarada de 60 g. O registro, sua URL e os valores originais foram preservados, mas o produto foi excluído dos 100 verificados.
-- Produtos sem porção numérica inequívoca ou com informação incompleta continuam fora da tabela confirmada; não há valores estimados.
+- `pendencias.json` mantém 33 itens Piracanjuba sem confirmação nutricional suficiente; não estão na publicação.
+- O mestre mantém *Chocolomba Gotas 100 g* como `inconsistente`: a soma dos macronutrientes excede a porção declarada na fonte. O registro e seus valores foram preservados e excluídos da publicação.
+- Os registros publicados não têm valores por 100 g/ml derivados de valores por porção. Campos não declarados permanecem nulos.
 
-## Arquivos de dados
+## Arquivos
 
-- `produtos.json`: mestre estruturado; inclui 100 verificados e o registro inconsistente preservado.
-- `produtos_v1_publicado.json`: pacote JSON com exatamente 100 itens verificados, sem pendências ou inconsistências.
-- `tabela_v1_100.csv`: exportação de 100 registros verificados, com URL e data por produto. Abre em planilhas com separador `;`.
-- `fontes.json`: índice das fontes documentais e datas de consulta.
-- `fabricantes.json`: inventário de fabricantes e marcas pesquisadas.
-- `cobertura.json`: contagens por fabricante e estado de pesquisa.
-- `pendencias.json`: itens identificados que ainda não podem ser publicados como verificados.
-
-Os dados por 100 g/ml são preenchidos somente quando declarados pela fonte. Quando uma fonte disponibiliza apenas valores por porção, o catálogo conserva a porção original e deixa os valores por 100 g/ml vazios, sem conversões calculadas.
+- `produtos.json`: mestre, com 218 verificados e 1 inconsistente.
+- `produtos_v1_publicado.json`: exatamente 218 registros verificados.
+- `tabela_v1_218.csv`: exportação correspondente, separador `;`, UTF-8 com BOM.
+- `tabela_v1_100.csv`: fotografia histórica da publicação inicial.
+- `fontes.json`: índice de fontes e datas de consulta.
+- `fabricantes.json` e `cobertura.json`: inventário e progresso; os censos continuam abertos.
+- `pendencias.json`: itens identificados que ainda não estão aptos à publicação.
 
 ## Método e limites
 
-A coleta usa texto de páginas oficiais, tabelas HTML e documentos PDF com texto selecionável. Nenhuma captura de tela ou interpretação multimodal de imagem foi usada nesta etapa. Se um dado existir apenas em imagem, a URL deve ser preservada e a informação continua pendente até leitura local por OCR confiável ou confirmação textual oficial.
+Priorize páginas oficiais, tabelas HTML e PDFs com texto selecionável. Não use screenshots ou interpretação multimodal de imagens. Para fonte exclusivamente visual, preserve a URL e use apenas OCR local confiável; se não for possível validar o conteúdo, mantenha o item pendente. Nunca estime nem derive valores nutricionais.

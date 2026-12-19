@@ -8,7 +8,7 @@ Não edite o aplicativo Nutryon, sua arquitetura, seu banco IndexedDB, APIs ou c
 
 ## Escopo vigente
 
-- A primeira versão publicada deve conter aproximadamente 100–200 produtos **verificados**. A tabela de 100 produtos já foi montada; a meta futura de 1.200–1.300 permanece válida e deve ser alcançada em atualizações incrementais.
+- A primeira versão publicada deve conter aproximadamente 100–200 produtos **verificados**. A publicação v0.2.0 contém 218 produtos verificados; a meta futura de 1.200–1.300 permanece válida e deve ser alcançada em atualizações incrementais.
 - Abrangência e rastreabilidade importam mais que alcançar uma quantidade. Pesquise fabricante por fabricante e portfólio por portfólio; não selecione apenas os produtos mais populares.
 - Para o Grupo Piracanjuba, priorize Wheys, bebidas proteicas e leites. Em queijos, mantenha um representante por tipo quando as diferenças forem só formato ou gramatura. Nos leites, não duplique tamanhos com a mesma composição. Deixe temporariamente fora creme de leite, leite condensado, manteiga e outros itens de menor prioridade da v1.
 - Inclua também alimentos convencionais, barras e snacks proteicos e bebidas prontas quando fizer sentido para a versão reduzida.

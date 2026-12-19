@@ -28,17 +28,26 @@
     "id": "brg-integralmedica",
     "fabricante": "BRG Suplementos Nutricionais Ltda.",
     "marcas_identificadas": [
-      "Integralmédica"
+      "Integralmédica",
+      "Darkness"
     ],
     "status_censo_fabricante": "aberto",
-    "registros_verificados": 6,
+    "registros_verificados": 48,
     "linhas_verificadas": [
-      "Whey 100% Pure"
+      "Protein Crisp Bar",
+      "Nutri Whey Protein",
+      "My Whey High Protein Shake",
+      "Iso Triple Zero",
+      "My Whey em pó",
+      "Creamass",
+      "VO2 Whey Bar",
+      "Darkbar",
+      "Carnibol"
     ],
     "fontes_portfolio": [
       "https://www.integralmedica.com.br/"
     ],
-    "data_verificacao": "2026-12-16"
+    "data_verificacao": "2026-12-18"
   },
   {
     "id": "pandurata-bauducco",
@@ -85,5 +94,68 @@
       "https://www.boldsnacks.com.br/collections/all"
     ],
     "data_verificacao": "2026-12-16"
+  },
+  {
+    "id": "growth-supplements",
+    "fabricante": "Growth Supplements",
+    "marcas_identificadas": [
+      "Growth Supplements"
+    ],
+    "status_censo_fabricante": "aberto",
+    "linhas_verificadas": [
+      "Whey Protein Concentrado",
+      "100% Whey Protein Concentrado"
+    ],
+    "registros_verificados": 4,
+    "data_verificacao": "2026-12-18"
+  },
+  {
+    "id": "danone-ltda.",
+    "fabricante": "Danone Ltda.",
+    "marcas_identificadas": [
+      "YoPRO"
+    ],
+    "status_censo_fabricante": "aberto",
+    "linhas_verificadas": [
+      "Pouch",
+      "Bebida Láctea UHT",
+      "Iogurte Líquido"
+    ],
+    "registros_verificados": 4,
+    "data_verificacao": "2026-12-18"
+  },
+  {
+    "id": "american-product-dark-lab",
+    "fabricante": "American Product LTDA",
+    "marcas_identificadas": [
+      "Dark Lab"
+    ],
+    "status_censo_fabricante": "aberto",
+    "registros_verificados": 43,
+    "linhas_verificadas": [
+      "Whey Protein Concentrado",
+      "100% Whey",
+      "Isolate Protein Fuse",
+      "Dark Mass",
+      "Creatine Protein Bar",
+      "Beef Protein",
+      "Iso Whey Zero Low Carb",
+      "Whey One"
+    ],
+    "data_verificacao": "2026-12-18"
+  },
+  {
+    "id": "dux-company-dux-human-health",
+    "fabricante": "DUX COMPANY S.A.",
+    "marcas_identificadas": [
+      "Dux Human Health"
+    ],
+    "status_censo_fabricante": "aberto",
+    "registros_verificados": 25,
+    "linhas_verificadas": [
+      "Whey Protein Concentrado",
+      "Whey Protein Isolado"
+    ],
+    "data_verificacao": "2026-12-18"
   }
 ]

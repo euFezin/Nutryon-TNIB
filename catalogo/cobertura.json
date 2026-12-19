@@ -1,5 +1,5 @@
 {
-  "data_atualizacao": "2026-12-16",
+  "data_atualizacao": "2026-12-18",
   "fabricantes": [
     {
       "fabricante": "Grupo Piracanjuba / Laticínios Bela Vista S.A.",
@@ -68,19 +68,28 @@
     },
     {
       "fabricante": "BRG Suplementos Nutricionais Ltda.",
-      "marca": "Integralmédica",
+      "marca": "Integralmédica / Darkness",
       "status_censo": "aberto",
       "linhas_mapeadas": [
-        "Whey 100% Pure"
+        "Protein Crisp Bar",
+        "Nutri Whey Protein",
+        "My Whey High Protein Shake",
+        "Iso Triple Zero",
+        "My Whey em pó",
+        "Creamass",
+        "VO2 Whey Bar",
+        "Darkbar",
+        "Carnibol"
       ],
-      "variantes_identificadas": 6,
-      "verificados": 6,
+      "variantes_identificadas": 48,
+      "verificados": 48,
       "pendentes": 0,
-      "registros_nutricionais_concluidos": 6,
+      "registros_nutricionais_concluidos": 48,
       "fontes": [
         "https://loca.integralmedica.com.br/WebTrade/Produtos/FichaTecnica/77212.pdf"
       ],
-      "observacao": "Seis sabores confirmados em ficha técnica oficial textual. Censo completo do portfólio permanece aberto."
+      "observacao": "Seis sabores confirmados em ficha técnica oficial textual. Censo completo do portfólio permanece aberto.",
+      "inconsistentes": 0
     },
     {
       "fabricante": "Pandurata Alimentos Ltda.",
@@ -126,21 +135,97 @@
         "https://www.boldsnacks.com.br/collections/all"
       ],
       "observacao": "28 variantes confirmadas em páginas oficiais com conteúdo nutricional textual. Censo completo do portfólio permanece aberto."
+    },
+    {
+      "fabricante": "Growth Supplements",
+      "marca": "Growth Supplements",
+      "status_censo": "aberto",
+      "linhas_mapeadas": [
+        "Whey Protein Concentrado",
+        "100% Whey Protein Concentrado"
+      ],
+      "variantes_identificadas": 4,
+      "verificados": 4,
+      "pendentes": 0,
+      "inconsistentes": 0,
+      "registros_nutricionais_concluidos": 4
+    },
+    {
+      "fabricante": "Danone Ltda.",
+      "marca": "YoPRO",
+      "status_censo": "aberto",
+      "linhas_mapeadas": [
+        "Pouch 15g",
+        "Bebida Láctea UHT 15g",
+        "Iogurte Líquido 15g"
+      ],
+      "variantes_identificadas": 4,
+      "verificados": 4,
+      "pendentes": 0,
+      "inconsistentes": 0,
+      "registros_nutricionais_concluidos": 4
+    },
+    {
+      "fabricante": "American Product LTDA",
+      "marca": "Dark Lab",
+      "status_censo": "aberto",
+      "linhas_mapeadas": [
+        "Whey Protein Concentrado",
+        "100% Whey",
+        "Isolate Protein Fuse",
+        "Dark Mass",
+        "Creatine Protein Bar",
+        "Beef Protein",
+        "Iso Whey Zero Low Carb",
+        "Whey One"
+      ],
+      "variantes_identificadas": 43,
+      "verificados": 43,
+      "pendentes": 0,
+      "inconsistentes": 0,
+      "registros_nutricionais_concluidos": 43,
+      "fontes": [
+        "Lote novos_itens_dark_lab_dux.json; páginas de produto oficiais citadas nos registros"
+      ],
+      "observacao": "43 variantes incluídas conforme lote recebido e confirmação do mantenedor. Censo completo do portfólio permanece aberto."
+    },
+    {
+      "fabricante": "DUX COMPANY S.A.",
+      "marca": "Dux Human Health",
+      "status_censo": "aberto",
+      "linhas_mapeadas": [
+        "Whey Protein Concentrado",
+        "Whey Protein Isolado"
+      ],
+      "variantes_identificadas": 25,
+      "verificados": 25,
+      "pendentes": 0,
+      "inconsistentes": 0,
+      "registros_nutricionais_concluidos": 25,
+      "fontes": [
+        "https://duxhumanhealth.com/produtos/whey-protein-concentrado-pote-900g/",
+        "https://duxhumanhealth.com/produtos/whey-protein-isolado-pote-900g/"
+      ],
+      "observacao": "25 variantes incluídas conforme páginas oficiais e lote recebido. Censo completo do portfólio permanece aberto."
     }
   ],
   "resumo_catalogo_v1": {
-    "total_registros_confirmados": 100,
-    "verificados": 100,
+    "total_registros_no_mestre": 219,
+    "total_registros_confirmados": 218,
+    "verificados": 218,
     "pendentes_no_inventario": 33,
     "inconsistentes": 1,
     "descontinuados": 0,
     "fabricantes_com_registros": {
-      "Laticínios Bela Vista S.A.": 15,
-      "BRG Suplementos Nutricionais Ltda.": 6,
       "Pandurata Alimentos Ltda.": 52,
-      "BOLD Snacks": 28
+      "Danone Ltda.": 4,
+      "American Product LTDA": 43,
+      "DUX COMPANY S.A.": 25,
+      "BRG Suplementos Nutricionais Ltda.": 48,
+      "Growth Supplements": 4,
+      "BOLD Snacks": 28,
+      "Laticínios Bela Vista S.A.": 15
     },
-    "observacao": "Contagens recalculadas diretamente dos status em produtos.json e da quantidade de itens em pendencias.json. tabela_v1_100.csv inclui somente verificados. Valores por 100 g/ml não foram calculados.",
-    "total_registros_no_mestre": 101
+    "observacao": "218 verificados na exportação v0.2.0; 1 inconsistente e 33 pendências no inventário permanecem fora dela. Censos de fabricantes seguem abertos."
   }
 }

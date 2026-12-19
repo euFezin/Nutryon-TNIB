@@ -1214,5 +1214,301 @@
     "url": "https://www.piracanjuba.com.br/produto/piracanjuba-proforce-chocolate-1l",
     "data_verificacao": "2026-12-16",
     "nota": "URL preservada do registro existente; nenhum reprocessamento da imagem foi realizado nesta reconciliação."
+  },
+  {
+    "id": "darkness-carnibol-blueberry-907g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://loca.integralmedica.com.br/WebTrade/Produtos/FichaTecnica/71089.pdf",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-protein-crisp-churros-doce-leite-540g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/crisp-bar/p?sabor=Churros+com+Doce+de+Leite&skuId=76169&tamanho=12+Unidades",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-protein-crisp-duo-crunch-540g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/crisp-bar/p?sabor=Duo+Crunch&tamanho=12+Unidades",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-protein-crisp-peanut-butter-540g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/crisp-bar/p?idsku=76189&sabor=Peanut+Butter&tamanho=12+Unidades",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-protein-crisp-leite-creme-avela-540g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/crisp-bar/p?idsku=1001139",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-protein-crisp-trufa-avela-540g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/crisp-bar/p?sabor=Trufa+de+Avel%C3%A3&tamanho=12+Unidades",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-protein-crisp-doce-coco-540g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://loca.integralmedica.com.br/WebTrade/Produtos/FichaTecnica/76190.pdf",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-protein-crisp-ovomaltine-540g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/barra-de-proteina-ovomaltine-integralmedica/p",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-nutri-whey-baunilha-900g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://loca.integralmedica.com.br/WebTrade/Produtos/FichaTecnica/77277.pdf",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-my-whey-protein-coco-250ml",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://loca.integralmedica.com.br/WebTrade/Produtos/FichaTecnica/77314.pdf",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-iso-triple-zero-baunilha-900g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/whey-protein-isolado-900g/p?idsku=76360&sabor=Baunilha&tamanho=900g",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-iso-triple-zero-chocolate-900g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/whey-protein-isolado-900g/p?sabor=Chocolate&skuId=1002371&tamanho=900g",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-iso-triple-zero-morango-900g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/whey-protein-isolado-900g/p?sabor=Morango&tamanho=900g",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-my-whey-baunilha-900g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/my-whey-po-pote/p?sabor=Shake+de+Baunilha&tamanho=900g",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-my-whey-morango-900g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/my-whey-po-pote/p?sabor=Shake+de+Morango&tamanho=900g",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-my-whey-chocolate-900g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/my-whey-po-pote/p?sabor=Shake+de+Chocolate&tamanho=900g",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "growth-whey-concentrado-natural-1000g",
+    "fabricante": "Growth Supplements",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.gsuplementos.com.br/whey-protein-concentrado-1kg-growth-supplements-p985936",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "growth-100-whey-baunilha-450g",
+    "fabricante": "Growth Supplements",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.gsuplementos.com.br/100-whey-protein-concentrado-baunilha",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "growth-100-whey-chocolate-450g",
+    "fabricante": "Growth Supplements",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.gsuplementos.com.br/100-whey-protein-concentrado-chocolate",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "growth-100-whey-morango-450g",
+    "fabricante": "Growth Supplements",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.gsuplementos.com.br/100-whey-protein-concentrado-morango",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-creamass-morango-3000g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/creamass-hipercalorico-com-creatina-3kg/p?sabor=Morango&skuId=1002210&tamanho=3Kg",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-creamass-cookies-3000g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/creamass-hipercalorico-com-creatina-3kg/p?idsku=1002207&sabor=Cookies&skuId=1002207&tamanho=3Kg",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-protein-crisp-cookies-cream-45g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/crisp-bar/p?sabor=Cookies+And+Cream&tamanho=12+Unidades",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-protein-crisp-brownie-chocolate-45g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/crisp-bar/p?sabor=Brownie+de+Chocolate&tamanho=12+Unidades",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "yopro-pouch-morango-160g",
+    "fabricante": "Danone Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.yopro.com.br/produtos/pouch/pouch-15g-morango/",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "yopro-pouch-morango-160g",
+    "fabricante": "Danone Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.yopro.com.br/faq/",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "yopro-uht-chocolate-250g",
+    "fabricante": "Danone Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.yopro.com.br/produtos/bebida-lactea-uht-15g-de-proteinas/bebida-lactea-proteica-yopro-chocolate/",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "yopro-iogurte-liquido-morango-250g",
+    "fabricante": "Danone Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.yopro.com.br/produtos/iogurte-liquido-15g/iogurte-liquido-yopro-morango/",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "yopro-iogurte-liquido-doce-de-leite-250g",
+    "fabricante": "Danone Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.yopro.com.br/produtos/iogurte-liquido-15g/iogurte-liquido-yopro-doce-leite/",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-vo2-whey-bar-coco-360g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.loca.integralmedica.com.br/WebTrade/Produtos/FichaTecnica/76193.pdf",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-creamass-baunilha-3000g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.loca.integralmedica.com.br/WebTrade/Produtos/FichaTecnica/77542.pdf",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-creamass-baunilha-3000g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/creamass-hipercalorico-com-creatina-3kg/p?sabor=Baunilha&tamanho=3Kg",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "integralmedica-creamass-chocolate-3000g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://www.integralmedica.com.br/creamass-hipercalorico-com-creatina-3kg/p?sabor=Chocolate&tamanho=3Kg",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "darkness-darkbar-cookies-and-cream-720g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://loca.integralmedica.com.br/WebTrade/Produtos/FichaTecnica/77486.pdf",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "darkness-carnibol-chocolate-900g",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "fonte oficial de produto ou ficha técnica textual",
+    "url": "https://loca.integralmedica.com.br/WebTrade/Produtos/FichaTecnica/77558.pdf",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte fornecida no lote v0.2.0; valores transcritos no registro do produto."
+  },
+  {
+    "id": "dux-whey-concentrado-2026-12-18",
+    "fabricante": "DUX COMPANY S.A.",
+    "tipo": "páginas oficiais de produto e informação nutricional",
+    "url": "https://duxhumanhealth.com/produtos/whey-protein-concentrado-pote-900g/",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte citada pelos registros de Whey Protein Concentrado Dux; valores e aminograma conforme lote recebido e confirmado pelo mantenedor."
+  },
+  {
+    "id": "dux-whey-isolado-2026-12-18",
+    "fabricante": "DUX COMPANY S.A.",
+    "tipo": "páginas oficiais de produto e informação nutricional",
+    "url": "https://duxhumanhealth.com/produtos/whey-protein-isolado-pote-900g/",
+    "data_verificacao": "2026-12-18",
+    "nota": "Fonte citada pelos registros de Whey Protein Isolado Dux; valores e aminograma conforme lote recebido e confirmado pelo mantenedor."
   }
 ]
