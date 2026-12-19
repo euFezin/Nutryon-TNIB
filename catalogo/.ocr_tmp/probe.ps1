@@ -1,0 +1,10 @@
+param([string]$ImagePath)
+$ErrorActionPreference='Stop';Add-Type -AssemblyName System.Runtime.WindowsRuntime
+$null=[Windows.Storage.Streams.InMemoryRandomAccessStream,Windows.Storage.Streams,ContentType=WindowsRuntime];$null=[Windows.Storage.Streams.DataWriter,Windows.Storage.Streams,ContentType=WindowsRuntime];$null=[Windows.Graphics.Imaging.BitmapDecoder,Windows.Graphics.Imaging,ContentType=WindowsRuntime];$null=[Windows.Media.Ocr.OcrEngine,Windows.Media.Ocr,ContentType=WindowsRuntime]
+$asTask=[System.WindowsRuntimeSystemExtensions].GetMethods()|Where-Object {$_.Name -eq 'AsTask' -and $_.IsGenericMethod -and $_.GetParameters().Count -eq 1}|Select-Object -First 1
+function AwaitWinRT($op,[Type]$t){$m=$script:asTask.MakeGenericMethod($t);$task=$m.Invoke($null,@($op));try{$task.Wait()}catch{throw "OCR_STEP type=$($t.FullName) error=$($task.Exception.InnerException.Message)"};$task.Result}
+$engine=[Windows.Media.Ocr.OcrEngine,Windows.Media.Ocr,ContentType=WindowsRuntime]::TryCreateFromUserProfileLanguages();if(-not$engine){throw 'OCR engine unavailable'}
+[byte[]]$bytes=[System.IO.File]::ReadAllBytes($ImagePath);$stream=New-Object Windows.Storage.Streams.InMemoryRandomAccessStream;$writer=New-Object Windows.Storage.Streams.DataWriter($stream);$writer.WriteBytes($bytes);$null=AwaitWinRT ($writer.StoreAsync()) ([UInt32]);$stream.Seek(0)
+$decoder=AwaitWinRT ([Windows.Graphics.Imaging.BitmapDecoder,Windows.Graphics.Imaging,ContentType=WindowsRuntime]::CreateAsync($stream)) ([Windows.Graphics.Imaging.BitmapDecoder,Windows.Graphics.Imaging,ContentType=WindowsRuntime]);$bitmap=AwaitWinRT ($decoder.GetSoftwareBitmapAsync()) ([Windows.Graphics.Imaging.SoftwareBitmap,Windows.Graphics.Imaging,ContentType=WindowsRuntime]);$result=AwaitWinRT ($engine.RecognizeAsync($bitmap)) ([Windows.Media.Ocr.OcrResult,Windows.Media.Ocr,ContentType=WindowsRuntime]);$result.Lines | ForEach-Object { $_.Words } | ForEach-Object { $w=$_.BoundingRect; {"$([math]::Round($w.Y,1))`t$([math]::Round($w.X,1))`t$($_.Text)"} } | Sort-Object { [double]($_ -split "`t")[0] },{ [double]($_ -split "`t")[1] }
+
+

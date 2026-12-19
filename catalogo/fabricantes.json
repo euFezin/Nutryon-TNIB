@@ -1,0 +1,89 @@
+[
+  {
+    "id": "grupo-piracanjuba",
+    "grupo_empresarial": "Grupo Piracanjuba",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "marcas_identificadas": [
+      "Piracanjuba",
+      "Piracanjuba ProForce",
+      "Piracanjuba Pirakids",
+      "Piracanjuba Seleção",
+      "Piracanjuba excellence",
+      "Piracanjuba + Milky Moo",
+      "Piracanjuba ZQUAD",
+      "LeitBom",
+      "Almond Breeze Brasil"
+    ],
+    "status_censo_fabricante": "aberto",
+    "observacao": "Marcas transcritas como universo inicial a reconciliar com a página oficial Nossas Marcas; o catálogo atual de produtos mostra as seis primeiras marcas, Zero Lactose e ZQUAD como linhas/agrupamentos, não necessariamente marcas independentes.",
+    "fontes_portfolio": [
+      "https://www.piracanjuba.com.br/produtos",
+      "https://www.piracanjuba.com.br/produtos/piracanjuba-proforce",
+      "https://www.piracanjuba.com.br/nossas-marcas/piracanjuba-proforce",
+      "https://www.piracanjuba.com.br/sobre-nos/imprensa/lancamentos/piracanjuba-proforce-expande-portfolio-de-suplementos-e-fortalece-presenca-no-mercado-de-nutricao-e-saude"
+    ],
+    "data_verificacao": "2026-12-16"
+  },
+  {
+    "id": "brg-integralmedica",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "marcas_identificadas": [
+      "Integralmédica"
+    ],
+    "status_censo_fabricante": "aberto",
+    "registros_verificados": 6,
+    "linhas_verificadas": [
+      "Whey 100% Pure"
+    ],
+    "fontes_portfolio": [
+      "https://www.integralmedica.com.br/"
+    ],
+    "data_verificacao": "2026-12-16"
+  },
+  {
+    "id": "pandurata-bauducco",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "marcas_identificadas": [
+      "Bauducco"
+    ],
+    "status_censo_fabricante": "aberto",
+    "registros_verificados": 51,
+    "linhas_verificadas": [
+      "Torradas",
+      "Cookies",
+      "Wafers",
+      "Bolinhos",
+      "Cereale",
+      "Biscoitos",
+      "Barras e snacks"
+    ],
+    "fontes_portfolio": [
+      "https://atendimento.bauducco.com.br/hc/pt-br/sections/1260801762450-Conhe%C3%A7a-nossos-produtos-e-nossas-deliciosas-receitas"
+    ],
+    "data_verificacao": "2026-12-16",
+    "registros_identificados": 52,
+    "registros_inconsistentes": 1
+  },
+  {
+    "id": "bold-snacks",
+    "fabricante": "BOLD Snacks",
+    "marcas_identificadas": [
+      "BOLD"
+    ],
+    "status_censo_fabricante": "aberto",
+    "registros_verificados": 28,
+    "linhas_verificadas": [
+      "BOLD 21g",
+      "BOLD 14g",
+      "BOLD Crunch",
+      "BOLD Wafer",
+      "BOLD Tube",
+      "BOLD Whey 3W"
+    ],
+    "fontes_portfolio": [
+      "https://www.boldsnacks.com.br/pages/comparativo-de-produtos",
+      "https://www.boldsnacks.com.br/collections/all"
+    ],
+    "data_verificacao": "2026-12-16"
+  }
+]

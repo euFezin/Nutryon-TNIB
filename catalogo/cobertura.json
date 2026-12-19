@@ -1,0 +1,146 @@
+{
+  "data_atualizacao": "2026-12-16",
+  "fabricantes": [
+    {
+      "fabricante": "Grupo Piracanjuba / Laticínios Bela Vista S.A.",
+      "status_censo": "aberto",
+      "marcas_mapeadas_inicialmente": 9,
+      "linhas_mapeadas_inicialmente": [
+        "bebidas proteicas ProForce 10g",
+        "15g",
+        "21g",
+        "23g",
+        "24g",
+        "creatina",
+        "pré-treino",
+        "produtos lácteos e alimentos do catálogo geral"
+      ],
+      "linha_atual_de_coleta": "Escopo v1: whey, bebidas proteicas e leites; tabelas visuais permanecem pendentes",
+      "variantes_identificadas_nesta_linha": 4,
+      "variantes_verificadas_nesta_linha": 2,
+      "variantes_pendentes_nesta_linha": 2,
+      "registros_nutricionais_concluidos": 15,
+      "variantes_verificadas_ProForce": 15,
+      "variantes_pendentes_ProForce_mapeadas": 11,
+      "observacoes": [
+        "Escopo da primeira versão restrito a wheys, bebidas proteicas e leites. Queijos consolidados por tipo caso sejam incluídos em atualização posterior. Creme de leite, leite condensado, manteiga e itens de menor prioridade ficam temporariamente fora.",
+        "Registros antigos preservados: 15 produtos verificados e 13 pendências preexistentes. Oito itens adiados (3 picolés, creatina, pré-treino e 3 sabores de gel) continuam registrados.",
+        "ProForce: 26 variantes identificadas (15 verificadas e 11 pendentes). Fora de ProForce no escopo: 17 formulações de leite, 3 bebidas ZQUAD e 2 bebidas Piracanjuba + Milky Moo, todas pendentes; também há 1 bebida ProForce Pasta de Amendoim pendente.",
+        "Escopo v1: 40 candidatos relevantes (7 wheys, 16 bebidas proteicas, 17 formulações de leite), 15 verificados e 25 pendentes; 8 registros adiados.",
+        "Tamanhos de leite com a mesma composição foram consolidados numa apresentação representativa. Diferenças declaradas de teor de gordura, lactose, proteína, A2 ou fortificação ficam separadas.",
+        "Tabelas nutricionais encontradas somente em imagens não foram processadas. Registros correspondentes permanecem pendentes; URLs das páginas oficiais estão preservadas.",
+        "Censo completo do grupo segue aberto; este recorte representa apenas categorias priorizadas da primeira versão."
+      ],
+      "fontes": [
+        "https://www.piracanjuba.com.br/produtos",
+        "https://www.piracanjuba.com.br/produtos/piracanjuba-proforce",
+        "https://www.piracanjuba.com.br/nossas-marcas/piracanjuba-proforce",
+        "https://www.piracanjuba.com.br/sobre-nos/imprensa/lancamentos/piracanjuba-proforce-expande-portfolio-de-suplementos-e-fortalece-presenca-no-mercado-de-nutricao-e-saude"
+      ],
+      "variantes_identificadas_ProForce": 26,
+      "variantes_identificadas_fora_proforce": 22,
+      "variantes_verificadas_fora_proforce": 0,
+      "variantes_pendentes_fora_proforce": 22,
+      "escopo_v1": {
+        "total_identificados": 40,
+        "verificados": 15,
+        "pendentes": 25,
+        "adiados": 8,
+        "categorias": {
+          "whey": {
+            "total": 7,
+            "verificados": 5,
+            "pendentes": 2
+          },
+          "bebidas_proteicas": {
+            "total": 16,
+            "verificados": 10,
+            "pendentes": 6
+          },
+          "leites": {
+            "total": 17,
+            "verificados": 0,
+            "pendentes": 17
+          }
+        },
+        "consolidacao": "Uma apresentação representativa por formulação de leite; sabores de bebidas e wheys permanecem separados; tamanhos iguais em composição ficam consolidados."
+      }
+    },
+    {
+      "fabricante": "BRG Suplementos Nutricionais Ltda.",
+      "marca": "Integralmédica",
+      "status_censo": "aberto",
+      "linhas_mapeadas": [
+        "Whey 100% Pure"
+      ],
+      "variantes_identificadas": 6,
+      "verificados": 6,
+      "pendentes": 0,
+      "registros_nutricionais_concluidos": 6,
+      "fontes": [
+        "https://loca.integralmedica.com.br/WebTrade/Produtos/FichaTecnica/77212.pdf"
+      ],
+      "observacao": "Seis sabores confirmados em ficha técnica oficial textual. Censo completo do portfólio permanece aberto."
+    },
+    {
+      "fabricante": "Pandurata Alimentos Ltda.",
+      "marca": "Bauducco",
+      "status_censo": "aberto",
+      "linhas_mapeadas": [
+        "Torradas",
+        "Cookies",
+        "Wafers",
+        "Bolinhos",
+        "Cereale",
+        "Biscoitos",
+        "Barras e snacks"
+      ],
+      "variantes_identificadas": 52,
+      "verificados": 51,
+      "pendentes": 0,
+      "registros_nutricionais_concluidos": 51,
+      "fontes": [
+        "https://atendimento.bauducco.com.br/hc/pt-br/sections/1260801762450-Conhe%C3%A7a-nossos-produtos-e-nossas-deliciosas-receitas"
+      ],
+      "observacao": "51 itens confirmados em artigos oficiais com conteúdo textual. Censo da seção oficial mapeia 113 artigos; artigos sem porção nutricional inequívoca ficam fora da tabela confirmada.",
+      "inconsistentes": 1
+    },
+    {
+      "fabricante": "BOLD Snacks",
+      "marca": "BOLD",
+      "status_censo": "aberto",
+      "linhas_mapeadas": [
+        "BOLD 21g",
+        "BOLD 14g",
+        "BOLD Crunch",
+        "BOLD Wafer",
+        "BOLD Tube",
+        "BOLD Whey 3W"
+      ],
+      "variantes_identificadas": 28,
+      "verificados": 28,
+      "pendentes": 0,
+      "registros_nutricionais_concluidos": 28,
+      "fontes": [
+        "https://www.boldsnacks.com.br/pages/comparativo-de-produtos",
+        "https://www.boldsnacks.com.br/collections/all"
+      ],
+      "observacao": "28 variantes confirmadas em páginas oficiais com conteúdo nutricional textual. Censo completo do portfólio permanece aberto."
+    }
+  ],
+  "resumo_catalogo_v1": {
+    "total_registros_confirmados": 100,
+    "verificados": 100,
+    "pendentes_no_inventario": 33,
+    "inconsistentes": 1,
+    "descontinuados": 0,
+    "fabricantes_com_registros": {
+      "Laticínios Bela Vista S.A.": 15,
+      "BRG Suplementos Nutricionais Ltda.": 6,
+      "Pandurata Alimentos Ltda.": 52,
+      "BOLD Snacks": 28
+    },
+    "observacao": "Contagens recalculadas diretamente dos status em produtos.json e da quantidade de itens em pendencias.json. tabela_v1_100.csv inclui somente verificados. Valores por 100 g/ml não foram calculados.",
+    "total_registros_no_mestre": 101
+  }
+}

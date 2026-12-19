@@ -1,0 +1,1218 @@
+[
+  {
+    "id": "piracanjuba-catalogo-geral-2026-12-16",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "catálogo oficial de produtos",
+    "url": "https://www.piracanjuba.com.br/produtos",
+    "data_verificacao": "2026-12-16",
+    "nota": "Catálogo possui filtros por marca/categoria e relações de produto; usado para descoberta, não como confirmação nutricional."
+  },
+  {
+    "id": "piracanjuba-proforce-whey-baunilha-product",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/whey-protein-concentrado-piracanjuba-proforce-sabor-baunilha",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma classificação como suplemento em pó, sabor, porção de preparo, ingredientes e alergênicos."
+  },
+  {
+    "id": "piracanjuba-proforce-whey-baunilha-nutrition",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "tabela nutricional oficial em imagem",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/tabela_wpc_baunilha-267.png",
+    "data_verificacao": "2026-12-16",
+    "nota": "Valores legíveis por porção de 32 g; sem base por 100 g na imagem consultada."
+  },
+  {
+    "id": "piracanjuba-proforce-whey-chocolate-product",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/whey-protein-concentrado-piracanjuba-proforce-sabor-chocolate",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma classificação como suplemento em pó, sabor, porção de preparo, ingredientes e alergênicos."
+  },
+  {
+    "id": "piracanjuba-proforce-whey-chocolate-nutrition",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "tabela nutricional oficial em imagem",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/tabela_wpcchocolate-269.png",
+    "data_verificacao": "2026-12-16",
+    "nota": "Valores legíveis por porção de 32 g; sem base por 100 g na imagem consultada."
+  },
+  {
+    "id": "piracanjuba-proforce-whey-cookies-product",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/whey-protein-concentrado-piracanjuba-proforce-sabor-cookies",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma classificação como suplemento em pó, sabor, porção de preparo, ingredientes e alergênicos."
+  },
+  {
+    "id": "piracanjuba-proforce-whey-cookies-nutrition",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "tabela nutricional oficial em imagem",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/tabela_wpccookies-271.png",
+    "data_verificacao": "2026-12-16",
+    "nota": "Valores legíveis por porção de 32 g; sem base por 100 g na imagem consultada."
+  },
+  {
+    "id": "piracanjuba-proforce-brand-page",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial da marca",
+    "url": "https://www.piracanjuba.com.br/nossas-marcas/piracanjuba-proforce",
+    "data_verificacao": "2026-12-16",
+    "nota": "Lista produtos e sabores, mas diverge da nomenclatura de alguns produtos e da contagem por grupo do catálogo geral; pendente de reconciliação."
+  },
+  {
+    "id": "piracanjuba-proforce-portfolio-release-2026-10",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "comunicado oficial de lançamento",
+    "url": "https://www.piracanjuba.com.br/sobre-nos/imprensa/lancamentos/piracanjuba-proforce-expande-portfolio-de-suplementos-e-fortalece-presenca-no-mercado-de-nutricao-e-saude",
+    "data_verificacao": "2026-12-16",
+    "nota": "Anuncia pré-treino, creatina, gel de carboidrato e whey em pó; o gel ainda não foi encontrado na listagem regular."
+  },
+  {
+    "id": "piracanjuba-proforce-bebidas-proteicas-23g",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "páginas oficiais de produto e tabelas nutricionais",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-proforce-frutas-vermelhas-250ml ; https://www.piracanjuba.com.br/produto/piracanjuba-proforce-cacau-250ml ; https://www.piracanjuba.com.br/produto/piracanjuba-proforce-cookies-and-cream-250ml ; https://www.piracanjuba.com.br/produto/piracanjuba-proforce-banoffee-250ml",
+    "data_verificacao": "2026-12-16",
+    "nota": "Quatro variantes têm páginas oficiais e imagens de tabela nutricional separadas; valores por 100 ml e por porção foram conferidos nas imagens oficiais."
+  },
+  {
+    "id": "piracanjuba-proforce-coco-250ml-tabela",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "tabela nutricional oficial em imagem",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/coco-264.png",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial por 100 ml e por unidade de 250 ml."
+  },
+  {
+    "id": "piracanjuba-proforce-chocolate-250ml-tabela",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "tabela nutricional oficial em imagem",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/chocolate-265.png",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial por 100 ml e por unidade de 250 ml."
+  },
+  {
+    "id": "piracanjuba-proforce-morango-250ml-tabela",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "tabela nutricional oficial em imagem",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/morango-266.png",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial por 100 ml e por unidade de 250 ml."
+  },
+  {
+    "id": "piracanjuba-proforce-cafe-250ml-tabela",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "tabela nutricional oficial em imagem",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/cafe-259.png",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial por unidade de 250 ml; inclui 100 mg cafeína e 1.000 mg taurina."
+  },
+  {
+    "id": "piracanjuba-proforce-coco-1l-tabela",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "tabela nutricional oficial em imagem",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/coco1l-262.png",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial por 100 ml e por copo de 200 ml, embalagem com 5 porções."
+  },
+  {
+    "id": "piracanjuba-proforce-chocolate-1l-tabela",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "tabela nutricional oficial em imagem",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/chocolate1l-263.png",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial por 100 ml e por copo de 200 ml, embalagem com 5 porções."
+  },
+  {
+    "id": "piracanjuba-proforce-whey-milk-450g-pagina",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/whey-protein-po-milk-piracanjuba-proforce-450g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome comercial, apresentação 450 g, porção 30 g, ingredientes e alergênicos."
+  },
+  {
+    "id": "piracanjuba-proforce-whey-milk-450g-tabela",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "tabela nutricional oficial em imagem",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/tabela-nutricionap--whey-proforce-milk-255.webp",
+    "data_verificacao": "2026-12-16",
+    "nota": "Valores conferidos visualmente por porção de 30 g; a imagem não apresenta coluna por 100 g."
+  },
+  {
+    "id": "piracanjuba-proforce-whey-chocolate-450g-pagina",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/whey-protein-po-chocolate-piracanjuba-proforce-450g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome comercial, apresentação 450 g, porção 30 g, ingredientes e alergênicos."
+  },
+  {
+    "id": "piracanjuba-proforce-whey-chocolate-450g-tabela",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "tabela nutricional oficial em imagem",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/tabela-nutricional--whey-proforce-chocolate-254.webp",
+    "data_verificacao": "2026-12-16",
+    "nota": "Valores conferidos visualmente por porção de 30 g; a imagem não apresenta coluna por 100 g."
+  },
+  {
+    "id": "proforce-picole-chocolate-product",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/picole-piracanjuba-proforce-chocolate-com-cobertura-e-crispy-de-chocolate",
+    "data_verificacao": "2026-12-16",
+    "nota": "Texto oficial confirma nome, alegações, ingredientes e alergênicos; não expõe tabela nutricional completa em texto nem peso líquido."
+  },
+  {
+    "id": "proforce-picole-morango-product",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/picole-piracanjuba-proforce-morango-com-cobertura-e-crispy-de-chocolate",
+    "data_verificacao": "2026-12-16",
+    "nota": "Texto oficial confirma nome, alegações, ingredientes e alergênicos; não expõe tabela nutricional completa em texto nem peso líquido."
+  },
+  {
+    "id": "proforce-picole-coco-product",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/picole-piracanjuba-proforce-coco-com-cobertura-de-chocolate-branco-e-crispy-de-chocolate",
+    "data_verificacao": "2026-12-16",
+    "nota": "Texto oficial confirma nome, alegações, ingredientes e alergênicos; não expõe tabela nutricional completa em texto nem peso líquido."
+  },
+  {
+    "id": "proforce-picole-portfolio-release-2026-03",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "comunicado oficial de lançamento",
+    "url": "https://www.piracanjuba.com.br/sobre-nos/imprensa/informativos/picole-piracanjuba-proforce-a-entrada-no-universo-highprotein-com-sabor-e-estilo",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma lançamento dos três sabores de picolé ProForce, 10 g de proteínas, zero lactose e sem adição de açúcar; fonte de descoberta, não substitui tabela nutricional."
+  },
+  {
+    "id": "proforce-milky-moo-chocolate-450g-page",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-proforce-po-milky-moo-chocolate-tempestade-450g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Texto oficial confirma nome, 450 g, dose de 30 g, proteína, ingredientes e alergênicos; tabela completa não disponível em texto."
+  },
+  {
+    "id": "proforce-milky-moo-milk-450g-page",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-proforce-po-milky-moo-milk-branca-450g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Texto oficial confirma nome, 450 g, dose de 30 g, proteína, ingredientes e alergênicos; tabela completa não disponível em texto."
+  },
+  {
+    "id": "proforce-pretreino-limao-page",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/pre-treino-piracanjuba-proforce-sabor-limao",
+    "data_verificacao": "2026-12-16",
+    "nota": "Página textual informa 301 g, porção de 7 g, 2 g beta-alanina, 200 mg cafeína, ingredientes e alergênicos; sem tabela completa em texto."
+  },
+  {
+    "id": "proforce-creatina-page",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/creatina-monohidratada-piracanjuba-proforce",
+    "data_verificacao": "2026-12-16",
+    "nota": "Página textual informa 300 g, dose de 5 g, creatina monohidratada, sabor neutro, ingredientes e alergênicos; sem tabela completa em texto."
+  },
+  {
+    "id": "proforce-gel-flavors-2026-10",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "comunicado oficial de lançamento",
+    "url": "https://www.piracanjuba.com.br/sobre-nos/imprensa/lancamentos/piracanjuba-proforce-expande-portfolio-de-suplementos-e-fortalece-presenca-no-mercado-de-nutricao-e-saude",
+    "data_verificacao": "2026-12-16",
+    "nota": "Anuncia sabores açaí com guaraná, água de coco e caramelo salgado, com faixa de 25–26 g de carboidratos por embalagem para a linha; sem correspondência por sabor ou apresentação exata."
+  },
+  {
+    "id": "proforce-milky-moo-milk-table-image",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "imagem de tabela nutricional associada na página oficial do produto",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/tabela-nutricionap--whey-proforce-milk-255.webp",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada como referência; imagem não processada. A associação/composição de SKU requer validação textual."
+  },
+  {
+    "id": "proforce-milky-moo-chocolate-table-image",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "imagem de tabela nutricional associada na página oficial do produto",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/tabela-nutricional--whey-proforce-chocolate-254.webp",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada como referência; imagem não processada. A associação/composição de SKU requer validação textual."
+  },
+  {
+    "id": "proforce-brand-page-pasta-amendoim",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial da marca",
+    "url": "https://www.piracanjuba.com.br/nossas-marcas/piracanjuba-proforce",
+    "data_verificacao": "2026-12-16",
+    "nota": "A página inclui Pasta de Amendoim 250 ml entre produtos, mas não foi localizada página individual nem ficha nutricional textual."
+  },
+  {
+    "id": "proforce-historic-release-pasta-amendoim",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "comunicado oficial de portfólio",
+    "url": "https://www.piracanjuba.com.br/sobre-nos/imprensa/lancamentos/piracanjuba-proforce-e-nova-marca-da-linha-de-proteicos-da-piracanjuba",
+    "data_verificacao": "2026-12-16",
+    "nota": "Comunicado oficial lista Pasta de Amendoim entre os sabores da linha de bebidas 23 g; fonte antiga e não usada para atribuir tabela nutricional ou disponibilidade atual."
+  },
+  {
+    "id": "piracanjuba-milky-moo-chocolate-com-avela-e-brigadeiro-branco-page",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-milky-moo-pandora-250ml",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma variante, embalagem 250 ml, 15 g de proteína, ingredientes e alergênicos; tabela completa não disponível em texto."
+  },
+  {
+    "id": "piracanjuba-milky-moo-brigadeiro-branco-com-morango-page",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-milky-moo-mimosa-250ml",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma variante, embalagem 250 ml, 15 g de proteína, ingredientes e alergênicos; tabela completa não disponível em texto."
+  },
+  {
+    "id": "piracanjuba-milky-moo-collab-release-2025",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "comunicado oficial de lançamento",
+    "url": "https://www.piracanjuba.com.br/sobre-nos/imprensa/lancamentos/grupo-piracanjuba-apresenta-collab-entre-piracanjuba-e-milky-moo-na-apas-show-2025",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma sabores Pandora/Mimosa, 15 g de proteína, embalagem 250 ml e sem açúcar adicionado; fonte complementar às páginas de produto."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-1",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-integral-piracanjuba-1l",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-2",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-semidesnatado-piracanjuba-1l",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-3",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-desnatado-piracanjuba-1l",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-4",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-integral-piracanjuba-zero-lactose-1l",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-5",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-semidesnatado-piracanjuba-zero-lactose-1l",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-6",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-desnatado-piracanjuba-zero-lactose-1l",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-7",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-desnatado-calcio-piracanjuba-1l",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-8",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-semidesnatado-piracanjuba-a2-1l",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-9",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-semidesnatado-piracanjuba-zero-lactose-a2-1l",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-10",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-semidesnatado-piracanjuba-zero-lactose-protein-1l",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-11",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-em-po-integral-piracanjuba-1kg",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-12",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-em-po-integral-instantaneo-piracanjuba-400g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-13",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-em-po-integral-instantaneo-piracanjuba-380g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-14",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-em-po-desnatado-instantaneo-piracanjuba-400g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-15",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-em-po-desnatado-instantaneo-piracanjuba-300g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-16",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-em-po-desnatado-instantaneo-piracanjuba-500g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "grupo-piracanjuba-leite-17",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/leite-em-po-integral-instantaneo-piracanjuba-a2-700g-1",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma nome/formulação, ingredientes, alergênicos e/ou alegações; tabela completa não foi transcrita por estar visual."
+  },
+  {
+    "id": "piracanjuba-zquad-1",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-zquad-berrybeat-250-ml",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma variante e informação textual de ingredientes/alegações; tabela nutricional completa não transcrita."
+  },
+  {
+    "id": "piracanjuba-zquad-2",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-zquad-chocoloud-250-ml",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma variante e informação textual de ingredientes/alegações; tabela nutricional completa não transcrita."
+  },
+  {
+    "id": "piracanjuba-zquad-3",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "página oficial do produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-zquad-vitahit-250-ml",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma variante e informação textual de ingredientes/alegações; tabela nutricional completa não transcrita."
+  },
+  {
+    "id": "integralmedica-whey-100-pure-ficha-77212",
+    "fabricante": "BRG Suplementos Nutricionais Ltda.",
+    "tipo": "ficha técnica oficial em PDF",
+    "url": "https://loca.integralmedica.com.br/WebTrade/Produtos/FichaTecnica/77212.pdf",
+    "data_verificacao": "2026-12-16",
+    "nota": "Ficha de Whey 100% Pure com portfólio de sabores, dados nutricionais por sabor, ingredientes, alergênicos e códigos EAN; fonte primária do fabricante hospedada em loca.integralmedica.com.br."
+  },
+  {
+    "id": "bauducco-bauducco-torrada-tradicional-142g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804728289-Torrada-Tradicional-142g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial de atendimento ao consumidor com identificação do produto, tabela nutricional, ingredientes e alergênicos quando disponíveis."
+  },
+  {
+    "id": "bauducco-bauducco-torrada-integral-160g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804721029-Torrada-Integral-160g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial de atendimento ao consumidor com identificação do produto, tabela nutricional, ingredientes e alergênicos quando disponíveis."
+  },
+  {
+    "id": "bauducco-bauducco-cookies-original-60g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804673910-Cookies-Original-60g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial de atendimento ao consumidor com identificação do produto, tabela nutricional, ingredientes e alergênicos quando disponíveis."
+  },
+  {
+    "id": "bauducco-bauducco-wafer-chocolate-78g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804728469-Wafer-Chocolate-78g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial de atendimento ao consumidor com identificação do produto, tabela nutricional, ingredientes e alergênicos quando disponíveis."
+  },
+  {
+    "id": "bauducco-bauducco-wafer-nozes-140g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804667190-Wafer-Nozes-140g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial de atendimento ao consumidor com identificação do produto, tabela nutricional, ingredientes e alergênicos quando disponíveis."
+  },
+  {
+    "id": "bauducco-bauducco-wafer-chocolate-avela-140g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804720649-Wafer-Chocolate-com-Avel%C3%A3-140g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial de atendimento ao consumidor com identificação do produto, tabela nutricional, ingredientes e alergênicos quando disponíveis."
+  },
+  {
+    "id": "bauducco-bauducco-wafer-limao-78g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804721809-Wafer-Lim%C3%A3o-78g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial de atendimento ao consumidor com identificação do produto, tabela nutricional, ingredientes e alergênicos quando disponíveis."
+  },
+  {
+    "id": "bauducco-bauducco-bolinho-brigadeiro-40g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804728629-Bolinho-Brigadeiro-40g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial de atendimento ao consumidor com identificação do produto, tabela nutricional, ingredientes e alergênicos quando disponíveis."
+  },
+  {
+    "id": "bauducco-bauducco-bolinho-gotas-chocolate-40g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804673490-Bolinho-Gotas-de-Chocolate-40g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial de atendimento ao consumidor com identificação do produto, tabela nutricional, ingredientes e alergênicos quando disponíveis."
+  },
+  {
+    "id": "grupo-pandurata-bauducco-identidade",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página institucional oficial",
+    "url": "https://www.bauducco.com.br/institucional/quem-somos",
+    "data_verificacao": "2026-12-16",
+    "nota": "Confirma relacionamento da marca Bauducco ao Grupo Pandurata."
+  },
+  {
+    "id": "bauducco-bauducco-maizena-170g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804673890-Biscoito-Maizena-170g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo oficial de atendimento Bauducco com tabela nutricional, ingredientes e alergênicos conforme disponibilizados."
+  },
+  {
+    "id": "bauducco-bauducco-barrinha-goiabinha-30g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804674250-Barrinha-Goiabinha-30g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo oficial de atendimento Bauducco com tabela nutricional, ingredientes e alergênicos conforme disponibilizados."
+  },
+  {
+    "id": "bauducco-bauducco-barrinha-chocolate-25g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804721409-Barrinha-Chocolate-25g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo oficial de atendimento Bauducco com tabela nutricional, ingredientes e alergênicos conforme disponibilizados."
+  },
+  {
+    "id": "bauducco-bauducco-amanteigado-leite-335g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804722369-Amanteigado-Leite-335g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo oficial de atendimento Bauducco com tabela nutricional, ingredientes e alergênicos conforme disponibilizados."
+  },
+  {
+    "id": "bauducco-bauducco-amanteigado-banana-canela-375g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804720469-Amanteigado-Banana-e-Canela-375g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo oficial de atendimento Bauducco com tabela nutricional, ingredientes e alergênicos conforme disponibilizados."
+  },
+  {
+    "id": "bauducco-bauducco-amanteigado-leite-gotas-chocolate-335g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804721589-Amanteigado-Leite-com-Gotas-de-Chocolate-335g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo oficial de atendimento Bauducco com tabela nutricional, ingredientes e alergênicos conforme disponibilizados."
+  },
+  {
+    "id": "bauducco-bauducco-chocolomba-gotas-100g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804666730-Chocolomba-Gotas-100g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo oficial de atendimento Bauducco com tabela nutricional, ingredientes e alergênicos conforme disponibilizados."
+  },
+  {
+    "id": "bauducco-bauducco-pao-mel-30g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804667010-P%C3%A3o-de-mel-30g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial Bauducco com identificação, informação nutricional textual e composição; verificação de produto em data registrada."
+  },
+  {
+    "id": "bauducco-bauducco-roll-chocolate-34g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804722069-Roll-Chocolate-34g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial Bauducco com identificação, informação nutricional textual e composição; verificação de produto em data registrada."
+  },
+  {
+    "id": "bauducco-bauducco-roll-ao-leite-34g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804720749-Roll-ao-Leite-34g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial Bauducco com identificação, informação nutricional textual e composição; verificação de produto em data registrada."
+  },
+  {
+    "id": "bauducco-bauducco-levissimo-cracker-integral-200g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804673390-Lev%C3%ADssimo-Cracker-Integral-200g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial Bauducco com identificação, informação nutricional textual e composição; verificação de produto em data registrada."
+  },
+  {
+    "id": "bauducco-bauducco-levissimo-cracker-200g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804721629-Lev%C3%ADssimo-Cracker-200g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial Bauducco com identificação, informação nutricional textual e composição; verificação de produto em data registrada."
+  },
+  {
+    "id": "bauducco-bauducco-levissimo-cracker-light-200g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804720709-Lev%C3%ADssimo-Craker-Light-200g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial Bauducco com identificação, informação nutricional textual e composição; verificação de produto em data registrada."
+  },
+  {
+    "id": "bauducco-bauducco-levissimo-queijo-130g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "página oficial de produto e tabela nutricional em texto",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804721349-Lev%C3%ADssimo-Queijo-130g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Fonte oficial Bauducco com identificação, informação nutricional textual e composição; verificação de produto em data registrada."
+  },
+  {
+    "id": "bauducco-bauducco-wafer-brigadeiro-78g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804721389-Wafer-Brigadeiro-78g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-bauducco-wafer-triplo-chocolate-140g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804665550-Wafer-Triplo-Chocolate-140g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-bauducco-wafer-duplo-chocolate-78g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804729389-Wafer-Duplo-Chocolate-78g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-bauducco-wafer-morango-140g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804665690-Wafer-Morango-140g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-bauducco-bolinho-morango-40g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804721549-Bolinho-Morango-40g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-bauducco-cookies-chocolate-100g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804718449-Cookies-Chocolate-100g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-bauducco-cookies-maxi-96g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804674070-Cookies-Maxi-96g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-bauducco-cereale-cookies-aveia-passas-140g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804675210-Cereale-Cookies-Integrais-Aveia-e-Passas-140g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-torrada-multigraos-284g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804722229-Torrada-Multigr%C3%A3os-284g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-cereale-cacau-castanhas-170g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804666790-Cereale-Cacau-Castanhas-170g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-cereale-cacau-aveia-mel-170g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804722029-Cereale-Cacau-Aveia-e-Mel-170g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-cereale-cookies-cacau-avela-140g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804721889-Cereale-Cookies-Integrais-Cacau-e-Avel%C3%A3-140g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-mini-wafer-morango-30g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804721049-Mini-wafer-morango-30g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-recheadinho-goiaba-112g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804674730-Recheadinho-Goiaba-112g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-recheadinho-brigadeiro-104g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804720729-Recheadinho-Brigadeiro-104g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-bolinho-chocolate-40g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804729209-Bolinho-Chocolate-40g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-choco-biscuit-meio-amargo-80g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804666010-Choco-Biscuit-Meio-Amargo-80g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-cereale-toast-integral-azeite-ervas",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804728349-Cereale-Toast-Integral-Azeite-e-Ervas",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-wafer-maxi-chocolate-117g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804721009-Wafer-Maxi-Chocolate-117g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-wafer-maxi-cookies",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804728709-Wafer-Maxi-Cookies",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-wafer-morango-78g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804673410-Wafer-Morango-78g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-torradinha-canape-110g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804721369-Torradinha-Canap%C3%A9-110g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-bolinho-laranja-30g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804722089-Bolinho-Laranja-30g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-bolinho-chocolate-pleno-30g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804674210-Bolinho-Chocolate-Pleno-30g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bold-21g-bombom-crocante",
+    "fabricante": "BOLD Snacks",
+    "tipo": "comparativo oficial de produtos com tabela nutricional textual",
+    "url": "https://www.boldsnacks.com.br/pages/comparativo-de-produtos",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial comparativa; composição nutricional discriminada por linha e sabor."
+  },
+  {
+    "id": "bold-21g-cookies-black",
+    "fabricante": "BOLD Snacks",
+    "tipo": "comparativo oficial de produtos com tabela nutricional textual",
+    "url": "https://www.boldsnacks.com.br/pages/comparativo-de-produtos",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial comparativa; composição nutricional discriminada por linha e sabor."
+  },
+  {
+    "id": "bold-21g-cookies-e-cream",
+    "fabricante": "BOLD Snacks",
+    "tipo": "comparativo oficial de produtos com tabela nutricional textual",
+    "url": "https://www.boldsnacks.com.br/pages/comparativo-de-produtos",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial comparativa; composição nutricional discriminada por linha e sabor."
+  },
+  {
+    "id": "bold-21g-chocomalte",
+    "fabricante": "BOLD Snacks",
+    "tipo": "comparativo oficial de produtos com tabela nutricional textual",
+    "url": "https://www.boldsnacks.com.br/pages/comparativo-de-produtos",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial comparativa; composição nutricional discriminada por linha e sabor."
+  },
+  {
+    "id": "bold-21g-doce-de-leite",
+    "fabricante": "BOLD Snacks",
+    "tipo": "comparativo oficial de produtos com tabela nutricional textual",
+    "url": "https://www.boldsnacks.com.br/pages/comparativo-de-produtos",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial comparativa; composição nutricional discriminada por linha e sabor."
+  },
+  {
+    "id": "bold-21g-trufa-de-chocolate",
+    "fabricante": "BOLD Snacks",
+    "tipo": "comparativo oficial de produtos com tabela nutricional textual",
+    "url": "https://www.boldsnacks.com.br/pages/comparativo-de-produtos",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial comparativa; composição nutricional discriminada por linha e sabor."
+  },
+  {
+    "id": "bold-14g-bombom-crocante",
+    "fabricante": "BOLD Snacks",
+    "tipo": "comparativo oficial de produtos com tabela nutricional textual",
+    "url": "https://www.boldsnacks.com.br/pages/comparativo-de-produtos",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial comparativa; composição nutricional discriminada por linha e sabor."
+  },
+  {
+    "id": "bold-14g-cookies-e-cream",
+    "fabricante": "BOLD Snacks",
+    "tipo": "comparativo oficial de produtos com tabela nutricional textual",
+    "url": "https://www.boldsnacks.com.br/pages/comparativo-de-produtos",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial comparativa; composição nutricional discriminada por linha e sabor."
+  },
+  {
+    "id": "bold-14g-chocomalte",
+    "fabricante": "BOLD Snacks",
+    "tipo": "comparativo oficial de produtos com tabela nutricional textual",
+    "url": "https://www.boldsnacks.com.br/pages/comparativo-de-produtos",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial comparativa; composição nutricional discriminada por linha e sabor."
+  },
+  {
+    "id": "bold-14g-doce-de-leite",
+    "fabricante": "BOLD Snacks",
+    "tipo": "comparativo oficial de produtos com tabela nutricional textual",
+    "url": "https://www.boldsnacks.com.br/pages/comparativo-de-produtos",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial comparativa; composição nutricional discriminada por linha e sabor."
+  },
+  {
+    "id": "bold-14g-trufa-de-chocolate",
+    "fabricante": "BOLD Snacks",
+    "tipo": "comparativo oficial de produtos com tabela nutricional textual",
+    "url": "https://www.boldsnacks.com.br/pages/comparativo-de-produtos",
+    "data_verificacao": "2026-12-16",
+    "nota": "Tabela oficial comparativa; composição nutricional discriminada por linha e sabor."
+  },
+  {
+    "id": "bauducco-muffin-integral-banana-castanhas-35g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804721429-Muffin-100-Integral-de-Banana-e-Castanhas",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-muffin-integral-cacau-aveia-35g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804665930-Muffin-100-Integral-de-Cacau-e-Aveia",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-muffin-integral-laranja-cereais-35g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804721689-Muffin-100-Integral-de-Laranja-e-Cereais",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bauducco-cereale-multigraos-130g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804666290-Cereale-Multigr%C3%A3os-130g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo de produto da central oficial Bauducco; transcrição baseada nas informações textuais da página."
+  },
+  {
+    "id": "bold-bold-21g-mousse-de-maracujá-60g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/bold-mousse-de-maracuja",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-crunch-brigadeiro-60g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/bold-crunch-brigadeiro",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-crunch-cookies-e-cream-60g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/bold-crunch-cookies-cream",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-crunch-morango-e-chantilly-60g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/pt-latam/products/bold-crunch-morango-chantilly",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-wafer-avelã-40g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/bold-wafer-avela",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-wafer-chocolate-ao-leite-40g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/bold-wafer-chocolate-ao-leite",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-wafer-chocolate-branco-40g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/bold-wafer-chocolate-branco",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-wafer-speculoos-40g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/bold-wafer-speculoos",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-tube-avelã-40g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/tube-avela-10gproteina",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-tube-trufa-de-chocolate-40g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/tube-trufa-de-chocolate-10gproteina",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-tube-speculoos-40g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/bold-tube-speculoos",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-tube-pistache-40g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/bold-tube-pistache",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-whey-3w-cookies-e-cream-900g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/bold-whey-cookies-cream-900g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-whey-3w-milkshake-de-baunilha-900g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/bold-whey-milkshake-de-baunilha-900g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-whey-3w-chocolate-ao-leite-900g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/bold-whey-chocolate-ao-leite-900g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-whey-3w-mousse-de-morango-900g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/bold-whey-mousse-de-morango-900g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bold-bold-whey-3w-doce-de-leite-900g",
+    "fabricante": "BOLD Snacks",
+    "tipo": "página oficial de produto com informação nutricional textual",
+    "url": "https://www.boldsnacks.com.br/products/bold-whey-doce-de-leite-900g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Conteúdo nutricional transcrito da página oficial do produto."
+  },
+  {
+    "id": "bauducco-pao-de-mel-branco-240g",
+    "fabricante": "Pandurata Alimentos Ltda.",
+    "tipo": "artigo oficial com tabela nutricional textual",
+    "url": "https://atendimento.bauducco.com.br/hc/pt-br/articles/1260804666850-P%C3%A3o-de-Mel-Branco-240g",
+    "data_verificacao": "2026-12-16",
+    "nota": "Artigo oficial informa porção de referência de 30 g; valores transcritos da tabela textual."
+  },
+  {
+    "id": "piracanjuba-proforce-bebida-frutas-vermelhas-250ml",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "referência oficial previamente registrada no produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-proforce-frutas-vermelhas-250ml",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada do registro existente; nenhum reprocessamento da imagem foi realizado nesta reconciliação."
+  },
+  {
+    "id": "piracanjuba-proforce-bebida-frutas-vermelhas-250ml",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "referência oficial previamente registrada no produto",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/frutas-vermelhas-260.png",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada do registro existente; nenhum reprocessamento da imagem foi realizado nesta reconciliação."
+  },
+  {
+    "id": "piracanjuba-proforce-bebida-cacau-250ml",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "referência oficial previamente registrada no produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-proforce-cacau-250ml",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada do registro existente; nenhum reprocessamento da imagem foi realizado nesta reconciliação."
+  },
+  {
+    "id": "piracanjuba-proforce-bebida-cacau-250ml",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "referência oficial previamente registrada no produto",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/cacau-261.png",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada do registro existente; nenhum reprocessamento da imagem foi realizado nesta reconciliação."
+  },
+  {
+    "id": "piracanjuba-proforce-bebida-cookies-and-cream-250ml",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "referência oficial previamente registrada no produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-proforce-cookies-and-cream-250ml",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada do registro existente; nenhum reprocessamento da imagem foi realizado nesta reconciliação."
+  },
+  {
+    "id": "piracanjuba-proforce-bebida-cookies-and-cream-250ml",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "referência oficial previamente registrada no produto",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/cookies-257.png",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada do registro existente; nenhum reprocessamento da imagem foi realizado nesta reconciliação."
+  },
+  {
+    "id": "piracanjuba-proforce-bebida-banoffee-250ml",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "referência oficial previamente registrada no produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-proforce-banoffee-250ml",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada do registro existente; nenhum reprocessamento da imagem foi realizado nesta reconciliação."
+  },
+  {
+    "id": "piracanjuba-proforce-bebida-banoffee-250ml",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "referência oficial previamente registrada no produto",
+    "url": "https://piracanjuba-institucional-prd.s3.sa-east-1.amazonaws.com/product_nutrition/image/banoffee-258.png",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada do registro existente; nenhum reprocessamento da imagem foi realizado nesta reconciliação."
+  },
+  {
+    "id": "piracanjuba-proforce-bebida-coco-250ml",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "referência oficial previamente registrada no produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-proforce-coco-250ml",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada do registro existente; nenhum reprocessamento da imagem foi realizado nesta reconciliação."
+  },
+  {
+    "id": "piracanjuba-proforce-bebida-chocolate-250ml",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "referência oficial previamente registrada no produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-proforce-chocolate-250ml",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada do registro existente; nenhum reprocessamento da imagem foi realizado nesta reconciliação."
+  },
+  {
+    "id": "piracanjuba-proforce-bebida-morango-250ml",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "referência oficial previamente registrada no produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-proforce-morango-250ml",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada do registro existente; nenhum reprocessamento da imagem foi realizado nesta reconciliação."
+  },
+  {
+    "id": "piracanjuba-proforce-bebida-cafe-250ml",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "referência oficial previamente registrada no produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-proforce-cafe-250ml",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada do registro existente; nenhum reprocessamento da imagem foi realizado nesta reconciliação."
+  },
+  {
+    "id": "piracanjuba-proforce-bebida-coco-1l",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "referência oficial previamente registrada no produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-proforce-coco-1l",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada do registro existente; nenhum reprocessamento da imagem foi realizado nesta reconciliação."
+  },
+  {
+    "id": "piracanjuba-proforce-bebida-chocolate-1l",
+    "fabricante": "Laticínios Bela Vista S.A.",
+    "tipo": "referência oficial previamente registrada no produto",
+    "url": "https://www.piracanjuba.com.br/produto/piracanjuba-proforce-chocolate-1l",
+    "data_verificacao": "2026-12-16",
+    "nota": "URL preservada do registro existente; nenhum reprocessamento da imagem foi realizado nesta reconciliação."
+  }
+]
