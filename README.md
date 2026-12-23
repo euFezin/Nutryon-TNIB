@@ -8,7 +8,7 @@ Base aberta e estruturada de alimentos industrializados e suplementos comerciali
 
 ## Estado atual
 
-A versão publicada (`v1`) inclui **218 produtos verificados** com dados nutricionais confirmados. O arquivo mestre contém **219 registros**, incluindo um produto inconsistente preservado para revisão; os 33 itens pendentes permanecem fora das exportações publicadas.
+A versão publicada (`v0.2.0`) inclui **218 produtos verificados** com dados nutricionais confirmados em fontes oficiais. O arquivo mestre preserva também itens pendentes e um registro inconsistente para revisão; esses registros não entram nas exportações publicadas.
 
 Consulte `catalogo/escopo_v1.md` para escopo e contagens. A estrutura dos arquivos e as regras de validação estão em `AGENTS.md` e `catalogo/INSTRUCOES_CONTINUIDADE.md`.
 
@@ -17,9 +17,8 @@ Consulte `catalogo/escopo_v1.md` para escopo e contagens. A estrutura dos arquiv
 ## Arquivos principais
 
 * `catalogo/produtos_v1_publicado.json` — Exportação JSON apenas com produtos `verificado`.
-* `catalogo/tabela_v1_218.csv` — Tabela CSV correspondente (delimitador `;`, UTF-8 com BOM).
-* `catalogo/tabela_v1_100.csv` — fotografia histórica da versão inicial.
-* `catalogo/produtos.json` — Catálogo mestre, incluindo registros não publicados.
+* `catalogo/tabela_v1_100.csv` — Tabela CSV correspondente (delimitador `;`, UTF-8 com BOM).
+* `catalogo/produtos.json` — Catálogo mestre, incluindo registros pendentes e inconsistentes.
 * `catalogo/pendencias.json` — Produtos identificados ainda sem confirmação nutricional completa.
 * `catalogo/fontes.json` — URLs documentais e datas de verificação.
 * `catalogo/fabricantes.json` e `catalogo/cobertura.json` — Inventário e progresso por fabricante.
@@ -28,22 +27,22 @@ Consulte `catalogo/escopo_v1.md` para escopo e contagens. A estrutura dos arquiv
 
 ## Critérios de dados
 
-* **Rastreabilidade:** cada produto publicado possui identidade comercial e dados nutricionais confirmados, fonte e data de verificação preservadas no registro.
-* **Sem estimativas ou conversões:** valores ausentes não são estimados. Valores por `100 g/ml` só são preenchidos quando declarados pela fonte.
-* **Deduplicação:** variantes de sabor ou formulação nutricionalmente distintas são registros separados. Diferenças apenas de tamanho/peso de embalagem com a mesma fórmula podem ser consolidadas.
+* **Rastreabilidade obrigatória:** cada produto publicado deve ter identidade comercial e informação nutricional confirmadas por fonte oficial do fabricante, com URL exata e data de verificação.
+* **Sem estimativas ou conversões:** valores ausentes não são estimados. Valores por `100 g/ml` só são preenchidos quando declarados diretamente pela fonte (não são calculados a partir da porção).
+* **Deduplicação:** variantes de sabor ou formulação nutricionalmente distintas são registros separados. Diferenças apenas de tamanho/peso de embalagem com a mesma fórmula são consolidadas em um representante.
 * **Publicação limpa:** itens pendentes, inconsistentes, descontinuados ou não localizados ficam fora das exportações publicadas.
 
 ---
 
 ## Fontes e imagens
 
-São priorizadas páginas e lojas oficiais, fichas técnicas e PDFs com texto selecionável. Não se utiliza interpretação multimodal de fotos ou capturas de tela. Quando a informação existe exclusivamente em imagem, a URL é preservada e o item permanece como `pendente` até haver leitura local confiável ou fonte textual confirmatória.
+São priorizadas páginas e lojas oficiais, fichas técnicas e PDFs com texto selecionável. Não se utiliza interpretação multimodal de fotos ou capturas de tela. Quando a informação existe apenas em imagem, a URL é preservada e o item permanece como `pendente` até haver fonte textual confiável.
 
 ---
 
 ## Contribuições e atualizações
 
-Antes de alterar dados, leia `AGENTS.md`. Toda atualização deve manter mestre, fontes, cobertura, pendências e exportações coerentes. A pesquisa é feita sistematicamente fabricante por fabricante, sem tratar uma meta numérica como conclusão do catálogo. O censo de fabricantes e linhas permanece aberto.
+Antes de alterar dados, leia `AGENTS.md`. Toda atualização deve manter mestre, fontes, cobertura, pendências e exportações coerentes. A pesquisa é feita sistematicamente fabricante por fabricante, sem tratar uma meta numérica como conclusão do catálogo.
 
 ---
 
